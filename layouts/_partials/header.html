@@ -1,11 +1,6 @@
 <header>
-  <a class="brand" href="{{ "/" | relURL }}">{{ site.Title }}</a>
-  <div class="right">
-    <nav class="menu">
-      {{ range site.Menus.main }}
-      <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
-      {{ end }}
-    </nav>
+  <div class="top">
+    <a class="brand" href="{{ "/" | relURL }}">{{ site.Title }}</a>
     <nav class="social">
       {{ range site.Params.social }}
       <a href="{{ .url }}" rel="me noopener" target="_blank" aria-label="{{ .name }}" title="{{ .name }}">
@@ -14,4 +9,9 @@
       {{ end }}
     </nav>
   </div>
+  <nav class="menu">
+    {{ range site.Menus.main }}
+    <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{ end }}
+  </nav>
 </header>

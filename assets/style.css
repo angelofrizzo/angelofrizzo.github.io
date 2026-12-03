@@ -14,11 +14,11 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.5rem; margin-bottom: 3.5rem; }
+header { margin-bottom: 3rem; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 header .brand { font-size: 1.3rem; color: var(--fg); text-decoration: none; letter-spacing: .01em; }
-.right { display: flex; align-items: center; gap: 1.75rem; }
 nav { display: flex; }
-.menu { gap: 1.25rem; font-variant: small-caps; letter-spacing: .05em; }
+.menu { gap: 1.5rem; margin-top: 1rem; padding: .5rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); font-variant: small-caps; letter-spacing: .05em; }
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover, nav a[aria-current] { color: var(--fg); }
 h1, h2, h3 { font-weight: normal; line-height: 1.25; }
