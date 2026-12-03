@@ -1,28 +1,27 @@
 :root {
-  --bg: #fdfdfc; --fg: #1d1d1f; --muted: #6e6e73; --accent: #0b57d0; --border: #e5e5e5;
+  --bg: #fbf7ec; --fg: #2b2823; --muted: #7a7266; --accent: #8a3b12; --border: #e6dfcc;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #141414; --fg: #e8e8e8; --muted: #9a9a9a; --accent: #8ab4f8; --border: #2a2a2a; }
+  :root { --bg: #1c1a16; --fg: #ece5d6; --muted: #a39a8a; --accent: #e0a070; --border: #34302a; }
 }
 * { box-sizing: border-box; }
 body {
-  max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem;
-  font: 1.05rem/1.65 system-ui, -apple-system, sans-serif;
+  max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  font-size: 1.15rem; line-height: 1.7;
   background: var(--bg); color: var(--fg);
+  -webkit-font-smoothing: antialiased;
 }
-a { color: var(--accent); text-underline-offset: 2px; }
-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; margin-bottom: 3rem; }
-header .brand { font-weight: 600; color: var(--fg); text-decoration: none; }
-nav { display: flex; gap: 1rem; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.5rem; margin-bottom: 3.5rem; }
+header .brand { font-size: 1.3rem; color: var(--fg); text-decoration: none; letter-spacing: .01em; }
+nav { display: flex; gap: 1.25rem; font-variant: small-caps; letter-spacing: .05em; }
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover, nav a[aria-current] { color: var(--fg); }
-h1, h2 { line-height: 1.25; }
-.posts { list-style: none; padding: 0; }
-.posts li { display: flex; gap: 1rem; margin: .4rem 0; }
-.posts time, .meta { color: var(--muted); font-variant-numeric: tabular-nums; }
-.posts time { flex-shrink: 0; }
-pre { padding: 1rem; overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; }
-code { font-size: .9em; }
+h1, h2, h3 { font-weight: normal; line-height: 1.25; }
+h1 { font-size: 2rem; }
+pre { padding: 1rem; overflow-x: auto; border: 1px solid var(--border); border-radius: 4px; }
+code { font-size: .85em; }
 img { max-width: 100%; height: auto; }
-footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
+footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .95rem; font-style: italic; }

@@ -1,6 +1,7 @@
 baseURL = "https://angelofrizzo.github.io/"
-languageCode = "it"
+locale = "it"
 title = "Angelo Frizzo"
+disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
   description = "Sito personale"
@@ -10,13 +11,6 @@ title = "Angelo Frizzo"
   pageRef = "/"
   weight = 1
 [[menus.main]]
-  name = "Post"
-  pageRef = "/posts"
-  weight = 2
-[[menus.main]]
   name = "About"
   pageRef = "/about"
-  weight = 3
-
-[markup.goldmark.renderer]
-  unsafe = false
+  weight = 2

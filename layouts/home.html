@@ -1,5 +1,3 @@
 {{ define "main" }}
 {{ .Content }}
-<h2>Ultimi post</h2>
-{{ partial "post-list.html" (first 5 (where site.RegularPages "Section" "posts")) }}
 {{ end }}
