@@ -16,7 +16,9 @@ body {
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.5rem; margin-bottom: 3.5rem; }
 header .brand { font-size: 1.3rem; color: var(--fg); text-decoration: none; letter-spacing: .01em; }
+.right { display: flex; align-items: center; gap: 1.75rem; }
 nav { display: flex; }
+.menu { gap: 1.25rem; font-variant: small-caps; letter-spacing: .05em; }
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover, nav a[aria-current] { color: var(--fg); }
 h1, h2, h3 { font-weight: normal; line-height: 1.25; }
@@ -26,7 +28,6 @@ code { font-size: .85em; }
 img { max-width: 100%; height: auto; }
 footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .95rem; font-style: italic; }
 .social { gap: .9rem; align-items: center; }
-.social a { display: inline-flex; align-items: center; gap: .3rem; }
-.social span { font: 700 1.6rem/1 system-ui, -apple-system, sans-serif; letter-spacing: .02em; }
+.social a { display: inline-flex; }
 .social svg { width: 1.3rem; height: 1.3rem; transition: color .15s; }
 .social a:hover { color: var(--accent); }

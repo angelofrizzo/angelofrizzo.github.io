@@ -13,7 +13,12 @@ disableKinds = ["taxonomy", "term", "RSS", "section"]
 [[params.social]]
   name = "LinkedIn"
   url = "https://www.linkedin.com/in/angelo-frizzo-389bb5200/"
-[[params.social]]
-  name = "CV"
+
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 1
+[[menus.main]]
+  name = "Curriculum"
   url = "/cv.pdf"
-  label = "CV"
+  weight = 2
