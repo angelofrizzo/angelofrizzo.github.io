@@ -3,8 +3,7 @@
   <nav class="social">
     {{ range site.Params.social }}
     <a href="{{ .url }}" rel="me noopener" target="_blank"{{ if not .label }} aria-label="{{ .name }}" title="{{ .name }}"{{ end }}>
-      {{ partial (printf "icons/%s.html" (lower .name)) . }}
-      {{ with .label }}<span>{{ . }}</span>{{ end }}
+      {{ with .label }}<span>{{ . }}</span>{{ else }}{{ partial (printf "icons/%s.html" (lower .name)) . }}{{ end }}
     </a>
     {{ end }}
   </nav>
