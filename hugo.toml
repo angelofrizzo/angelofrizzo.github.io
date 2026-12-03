@@ -26,3 +26,5 @@ disableKinds = ["taxonomy", "term", "RSS"]
   name = "Curriculum"
   url = "/cv.pdf"
   weight = 3
+  [menus.main.params]
+    newTab = true

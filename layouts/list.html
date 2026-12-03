@@ -1,10 +1,12 @@
 {{ define "main" }}
 {{ .Content }}
+{{ with .Pages }}
 <ul class="works">
-  {{ range .Pages }}
+  {{ range . }}
   <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }} — {{ . }}{{ end }}</li>
-  {{ else }}
-  <li class="empty">Coming soon.</li>
   {{ end }}
 </ul>
+{{ else }}
+<p class="empty">Coming soon.</p>
+{{ end }}
 {{ end }}

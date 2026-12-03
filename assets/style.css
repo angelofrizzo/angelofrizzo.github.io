@@ -34,4 +34,4 @@ footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--border
 .works { padding-left: 1.2rem; }
 .works li::marker { color: var(--muted); }
 .works li { margin: .5rem 0; }
-.works .empty { color: var(--muted); font-style: italic; }
+.empty { color: var(--muted); font-style: italic; }

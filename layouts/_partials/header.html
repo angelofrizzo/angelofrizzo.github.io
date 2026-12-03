@@ -11,7 +11,7 @@
   </div>
   <nav class="menu">
     {{ range site.Menus.main }}
-    <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}{{ if .Params.newTab }} target="_blank" rel="noopener"{{ end }}>{{ .Name }}</a>
     {{ end }}
   </nav>
 </header>
