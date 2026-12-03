@@ -1,15 +1,18 @@
 baseURL = "https://angelofrizzo.github.io/"
-locale = "it"
+locale = "en"
 title = "Angelo Frizzo"
 disableKinds = ["taxonomy", "term", "RSS", "section"]
 
 [params]
-  description = "Sito personale"
+  description = "Personal website"
 
-# Link social mostrati nell'header, in quest'ordine
+# Links shown in the header, in this order
 [[params.social]]
   name = "GitHub"
   url = "https://github.com/angelofrizzo"
 [[params.social]]
   name = "LinkedIn"
   url = "https://www.linkedin.com/in/angelo-frizzo-389bb5200/"
+[[params.social]]
+  name = "CV"
+  url = "/cv.pdf"
