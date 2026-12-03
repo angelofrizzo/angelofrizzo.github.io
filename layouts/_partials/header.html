@@ -2,8 +2,9 @@
   <a class="brand" href="{{ "/" | relURL }}">{{ site.Title }}</a>
   <nav class="social">
     {{ range site.Params.social }}
-    <a href="{{ .url }}" rel="me noopener" target="_blank" aria-label="{{ .name }}" title="{{ .name }}">
+    <a href="{{ .url }}" rel="me noopener" target="_blank"{{ if not .label }} aria-label="{{ .name }}" title="{{ .name }}"{{ end }}>
       {{ partial (printf "icons/%s.html" (lower .name)) . }}
+      {{ with .label }}<span>{{ . }}</span>{{ end }}
     </a>
     {{ end }}
   </nav>

@@ -16,3 +16,4 @@ disableKinds = ["taxonomy", "term", "RSS", "section"]
 [[params.social]]
   name = "CV"
   url = "/cv.pdf"
+  label = "CV"

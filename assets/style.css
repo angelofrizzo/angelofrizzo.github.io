@@ -26,6 +26,7 @@ code { font-size: .85em; }
 img { max-width: 100%; height: auto; }
 footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .95rem; font-style: italic; }
 .social { gap: .9rem; align-items: center; }
-.social a { display: inline-flex; }
+.social a { display: inline-flex; align-items: center; gap: .3rem; }
+.social span { font-size: 1rem; letter-spacing: .04em; line-height: 1; }
 .social svg { width: 1.3rem; height: 1.3rem; transition: color .15s; }
 .social a:hover { color: var(--accent); }
