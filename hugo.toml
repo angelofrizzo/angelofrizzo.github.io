@@ -1,10 +1,10 @@
 baseURL = "https://angelofrizzo.github.io/"
 locale = "en"
 title = "Angelo Frizzo"
-disableKinds = ["taxonomy", "term", "RSS", "section"]
+disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-  description = "Personal website"
+  description = "Angelo Frizzo — personal website"
 
 # Links shown in the header, in this order
 [[params.social]]
@@ -19,6 +19,10 @@ disableKinds = ["taxonomy", "term", "RSS", "section"]
   pageRef = "/"
   weight = 1
 [[menus.main]]
+  name = "Works"
+  pageRef = "/works"
+  weight = 2
+[[menus.main]]
   name = "Curriculum"
   url = "/cv.pdf"
-  weight = 2
+  weight = 3
